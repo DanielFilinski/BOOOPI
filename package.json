@@ -1,0 +1,25 @@
+{
+  "name": "booopi-website-refactoring",
+  "version": "1.0.0",
+  "description": "Website refactoring project for Инвалид и среда organization",
+  "main": "scrape-site.js",
+  "scripts": {
+    "download": "node scrape-site.js",
+    "download:site1": "node scrape-site.js 1",
+    "download:site2": "node scrape-site.js 2",
+    "download:both": "npm run download:site1 && npm run download:site2"
+  },
+  "keywords": [
+    "website",
+    "scraper",
+    "refactoring",
+    "seo"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "website-scraper": "^5.3.1"
+  }
+}
+
+

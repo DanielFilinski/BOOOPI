@@ -1,0 +1,27 @@
+# Downloaded sites
+site1-www/
+site2-dae/
+downloaded-site/
+
+# Node modules if using Node.js tools
+node_modules/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+
