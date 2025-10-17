@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>УКантакце | Уваход</title>
+    <link type="text/css" rel="stylesheet" href="../../vk.com/css/al/common.6061a32f.css"><link type="text/css" rel="stylesheet" href="../../vk.com/css/al/base.ce5ac853.css"><link type="text/css" rel="stylesheet" href="../../vk.com/css/al/vkui.d1afb50b.css"><link type="text/css" rel="stylesheet" href="../../vk.com/css/al/fonts_utf.7fa94ada.css"><link type="text/css" rel="stylesheet" href="../../vk.com/css/al/fonts_cnt_async.4881739c.css">
+    <link type="text/css" rel="stylesheet" href="../../vk.com/css/api/oauth_popup.0a7f8c1a.css">
+    <script type="text/javascript" language="javascript" src="../../vk.com/dist/public/api/common_light.f51e91b42cb89a8f4ca1454d5a0d3cb6_2.js"></script>
+    <script type="text/javascript" language="javascript">// <![CDATA[
+      function allow(button) {
+        if (isButtonLocked(button)) return false;
+        lockButton(button);
+
+        var addr = '';
+        if (isChecked('allow_notifications')) {
+          addr = '&notify=1';
+        }
+        if (isChecked('denied_email')) {
+          addr += '&email_denied=1';
+        }
+        if (isChecked('denied_phone')) {
+          addr += '&phone_denied=1';
+        }
+        location.href = "https://login.vk.com/?act=grant_access&client_id=-1&settings=0&scope=&response_type=code&group_ids=&token_type=0&v=&display=widget&ip_h=0ed72993cd0cb68f9f&hash=1760653209_e2835a3b8c32d621e6&https=1&state=&redirect_uri=https%3A%2F%2Fvk.com%2Fshare.php%3Furl%3Dhttp%3A%2F%2Fwmeste.by%2Fsposob-oplaty%2F"+addr;
+        return false;
+      }
+
+      function cancel() {
+        location.href = "https://login.vk.com/?act=grant_access&client_id=-1&settings=0&scope=&response_type=code&group_ids=&token_type=0&v=&display=widget&ip_h=0ed72993cd0cb68f9f&hash=1760653209_e2835a3b8c32d621e6&https=1&state=&redirect_uri=https%3A%2F%2Fvk.com%2Fshare.php%3Furl%3Dhttp%3A%2F%2Fwmeste.by%2Fsposob-oplaty%2F&cancel=1";
+        return false;
+      }
+
+      function login(button) {
+        if (isButtonLocked(button)) return false;
+        lockButton(button);
+        document.querySelector('#login_submit').submit();
+      }
+
+      function doResize(onResize) {
+        onResize && setTimeout(function() {
+          doResize()
+        }, 100);
+
+        if (!hasClass(document.body, 'oauth_centered') && !onResize) {
+          if (window.outerHeight !== void 0) {
+            var panelH = (window.outerHeight - window.innerHeight) | 0,
+              panelW = (window.outerWidth - window.innerWidth) | 0;
+          } else {
+            var panelH = 50,
+              panelW = 0;
+          }
+          var contentH = Math.max(document.querySelector('#oauth_wrap_content').offsetHeight, 430),
+            contentW = 655;
+          window.resizeTo(contentW + panelW, contentH + panelH);
+          window.moveTo(
+            (screen.width - contentW) / 2 + (screen.availLeft | 0),
+            ((screen.height - contentH) / 2) + (screen.availTop | 0)
+          );
+        }
+      }
+
+      function toggleEmailPrivacy() {
+        checkbox('denied_email');
+        if (!isChecked('denied_email')) {
+          hide('denied_email');
+          show('allowed_email');
+        } else {
+          hide('allowed_email');
+          show('denied_email');
+        }
+      }
+
+      function togglePhonePrivacy() {
+        checkbox('denied_phone');
+        if (!isChecked('denied_phone')) {
+          hide('denied_phone');
+          show('allowed_phone');
+        } else {
+          hide('allowed_phone');
+          show('denied_phone');
+        }
+      }
+
+      if (parent && parent != window) {
+        location.href = "https://oauth.vk.com/blank.html";
+      }
+
+      
+    // ]]></script>
+  </head>
+
+  <body onload="doResize();" class="VK oauth_full">
+    <script>
+      if (window.devicePixelRatio >= 2) document.body.className += ' is_2x';
+    </script>
+    <div class="oauth_wrap">
+      <div class="oauth_wrap_inner">
+        <div class="oauth_wrap_content" id="oauth_wrap_content">
+          <div class="oauth_head">
+  <a class="oauth_logo fl_l" href="../../vk.com/" target="_blank"></a>
+  <div id="oauth_head_info" class="oauth_head_info fl_r">
+  <a class="oauth_reg_link" href="../../vk.com/join/reg%3D1.html" target="_blank">Рэгістрацыя</a>
+</div>
+</div>
+
+<div class="oauth_content box_body clear_fix">
+  <div class="box_msg_gray box_msg_padded">Для працягу Вам неабходна ўвайсці <b>УКантакце</b>.</div>
+
+  <form method="POST" id="login_submit" action="https://login.vk.com/?act=login&amp;soft=1">
+    <div class="oauth_form">
+
+      
+
+      <div>
+        <div class="oauth_form_login_content">
+          <input type="hidden" name="ip_h" value="0ed72993cd0cb68f9f">
+          <input type="hidden" name="lg_domain_h" value="99be3c393b7c9d2e19">
+          <input type="hidden" name="_origin" value="https://oauth.vk.com">
+          <input type="hidden" name="to" value="aHR0cHM6Ly9vYXV0aC52ay5jb20vYXV0aG9yaXplP2NsaWVudF9pZD0tMSZyZWRpcmVjdF91cmk9aHR0cHMlM0ElMkYlMkZ2ay5jb20lMkZzaGFyZS5waHAlM0Z1cmwlM0RodHRwJTNBJTJGJTJGd21lc3RlLmJ5JTJGc3Bvc29iLW9wbGF0eSUyRiZyZXNwb25zZV90eXBlPSZzY29wZT0wJnY9JnN0YXRlPSZkaXNwbGF5PXdpZGdldA--">
+          <input type="hidden" id="expire" name="expire" value="0">
+
+          <div class="oauth_form_header">Тэлефон або email</div>
+          <input type="text" class="oauth_form_input dark" name="email" value="">
+          <div class="oauth_form_header">Пароль</div>
+          <input type="password" class="oauth_form_input dark" name="pass">
+        </div>
+
+        <input type="hidden" name="captcha_sid" value="bb910955-341c-4d5c-bb2b-d65b5513ad67">
+
+<div class="oauth_form_not_robot_captcha_container"></div>
+<input class="oauth_form_not_robot_captcha_token_input" type="hidden" name="success_token">
+
+<script type="text/javascript" language="javascript" src="../../static.vk.com/captchaSDK/loader/1/umd/index.js"></script>
+
+<script>
+  (function() {
+    const initNotRobotCaptcha = async () => {
+      const { CaptchaWidget } = await window.vkidCaptcha;
+      const captchaWidget = new CaptchaWidget();
+      const captchaContainer = document.querySelector('.oauth_form_not_robot_captcha_container');
+
+      try {
+        const successToken = await captchaWidget.show({
+          container: captchaContainer,
+          iframeSrc: 'https://id.vk.com/not_robot_captcha?domain=vk.com&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJkUG12S09QX25UZWlfVmYwIiwia2lkIjoiNjlkMTUxMjgtMmU5NS00NTM1LWE0NjUtNjA5ZDQyYjA5NTg2IiwidGFnIjoiMzNHVzE5cVFENHRpdEhWY2xMc2RnUSIsInppcCI6IkRFRiJ9.pi-Z-Dof8w1E51hGIKisxoj0GnUCZpkSHtZz8A7X_zM.d139NlbSjDXFV0aT.aOeQbT50MWapg0vaPT6M9drvJBy3Kwk7A4nVfVr7jH21TR7_ICB_DNDY9iBd-ozCJ9IjxoFK_Kf5tn9Qk6xEpiEsfCBxVnREVmJb5V6j7yDMqzr2r-HxlxQ2_a4L3pyzvVHgPbWHmxk2UQpaJopZOsXSLfExAkxM9Ak5GapP8R1gG8TIFSFd2dURADHNDPtvhlULAxq5MX9HXQ7oYBdzoizky2jQEOiE4TplOXieq5FNPAV72ZKrej4fhmZUX1IP_KWPaBRAXqZc_wlZO6avBNS8i-4Evqumi2dOM-4LjyQAgHtZ2e1b4pBJ_TqtnSGcfM4dCAgrUaiP8XCf-vvvs_-6aO-pFC58xYAoh4S3fWjDmEbVRMvrCxfmEGVBZQt4oLL2Psn8CeXb32Aa9Cqasd_DHX2mFc0ID2yr23uWHfsAsIr0ot1bgVDcCBlk3LXMlgQ53zw66h7RPqYHeCrGItYls33wgkVrERO00-KLStZmIQ34SzNRYsl1F3WvEd47l0hnBk9qlSKn_5YklyCbPQp09-d8bZ8p2wfO10hWY7Ml-N9ILCj4JfZPNuyJee4NQCHLYzLENS2e8fLQXUdoM20L1pswyyz5Q51-cAtagAQkDGv9UauJkX4D51y3oKEIitGvvOAYwbvIi2FZlGflWXeEmu8-nm3ZJ3td-sFY3K0njdJEBLs_yiiQwXqK0JrAftB4gctR2dJYtBWbXg1rVAaGyfyufh_h8L824eyHyjhGPslEnUqZbEzjFSjQqvP6y3v0y-16GHFYVEWMeNHlmM7b-_kPpLflZH4qcB-Xea4kEYBAqZOGHLSL7s1A3CLFgBH67qhDoN28BUHjF0SZmGck2fKgHhYq2h6vZD3XKyDoS83XEO17jcZ5vq-QFoOV0fqBi25mCfP_fWFVubKUK4NVmVEsEmkS0_AZA0OI_SU-GGoOhyiL3ZnONCgMD-4Zxu9N2QbMXZaSTm_TZcjsBnj_34TfTdNtLWndgA.btszknqKVoz4g367CLPpJw&variant=popup&blank=1',
+          captchaType: 'type_1',
+          view: 'block',
+        });
+        const tokenInputElement = document.querySelector('.oauth_form_not_robot_captcha_token_input');
+        tokenInputElement.value = successToken;
+      } catch (error) {
+        if (error !== 'close') {
+          console.error(error);
+        }
+      }
+    };
+
+    initNotRobotCaptcha();
+  })();
+</script>
+
+        <div class="oauth_form_login_content">
+          <button class="flat_button oauth_button button_wide" id="install_allow" type="submit" onclick="return login(this);">Увайсці</button>
+          <a class="oauth_forgot" href="../../id.vk.com/restore/" target="_blank">Забыліся на пароль?</a>
+          <input type="submit" name="submit_input" class="unshown">
+        </div>
+      </div>
+    </div>
+  </form>
+</div>
+        </div>
+      </div>
+    </div>
+  
+</body></html>

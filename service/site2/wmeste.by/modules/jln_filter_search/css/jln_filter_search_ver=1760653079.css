@@ -1,0 +1,328 @@
+.b-jFilter .slide-enter-active {
+  -moz-transition-duration: 0.3s;
+  -webkit-transition-duration: 0.3s;
+  -o-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -moz-transition-timing-function: ease-in;
+  -webkit-transition-timing-function: ease-in;
+  -o-transition-timing-function: ease-in;
+  transition-timing-function: ease-in;
+}
+.b-jFilter .slide-leave-active {
+  -moz-transition-duration: 0.3s;
+  -webkit-transition-duration: 0.3s;
+  -o-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -moz-transition-timing-function: cubic-bezier(0, 1, 0.5, 1);
+  -webkit-transition-timing-function: cubic-bezier(0, 1, 0.5, 1);
+  -o-transition-timing-function: cubic-bezier(0, 1, 0.5, 1);
+  transition-timing-function: cubic-bezier(0, 1, 0.5, 1);
+}
+.b-jFilter .slide-enter-to,
+.b-jFilter .slide-leave {
+  max-height: 100px;
+  overflow: hidden;
+}
+.b-jFilter .slide-enter,
+.b-jFilter .slide-leave-to {
+  overflow: hidden;
+  max-height: 0;
+}
+.b-jFilter .fade-enter,
+.b-jFilter .fade-leave-active {
+  opacity: 0;
+}
+.b-jFilter .fade-enter-active,
+.b-jFilter .fade-leave-active {
+  transition: opacity 0.5s;
+}
+.b-jFilter .jFilter-row-buttons {
+  margin: 50px auto 60px;
+}
+.b-jFilter .big-btn {
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+  margin: 0 15px;
+}
+@media only screen and (min-width: 961px) {
+  .b-jFilter .big-btn {
+    margin: 0 30px;
+    min-width: 280px;
+  }
+}
+.b-jFilter .controls {
+  padding: 30px 15px 20px;
+  margin: 0 auto 15px;
+  transition: all 0.3s ease;
+  background: #f3f3f3;
+  border: 1px solid #e77817;
+}
+.b-jFilter .controls.is-grid-hidden {
+  opacity: 0.5;
+}
+.b-jFilter .controls .filter-block {
+  position: relative;
+  display: inline;
+  margin: 0 3px;
+}
+.b-jFilter .controls .filter-block:first-child {
+  margin-left: 0;
+}
+.b-jFilter .controls .filter-block:last-child {
+  margin-right: 0;
+}
+.b-jFilter .controls .filter-block--ages {
+  margin: 0 12px;
+}
+.b-jFilter .controls .filter-block--group label {
+  min-width: 162px;
+}
+.b-jFilter .controls .filter-block .filter-label {
+  position: absolute;
+  top: -30px;
+  left: 0;
+  font-size: 14px;
+  line-height: 1;
+  width: 100%;
+  padding: 4px 0 2px 3px;
+}
+.b-jFilter .controls button,
+.b-jFilter .controls select {
+  cursor: pointer;
+  background: #9E9E9E;
+  color: white;
+  border: none;
+  padding: 3px 10px;
+  transition: all 0.3s ease;
+  min-height: 36px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+.b-jFilter .controls button:hover,
+.b-jFilter .controls select:hover {
+  background: #858585;
+}
+.b-jFilter .controls button.is-checked {
+  background: #e77817;
+}
+.b-jFilter .controls .button-right {
+  float: right;
+  background: #9E9E9E;
+  font-size: 14px;
+}
+.b-jFilter .controls .button-right:hover {
+  background: #858585;
+}
+.b-jFilter .controls select {
+  padding-right: 3px;
+  max-width: 130px;
+}
+.b-jFilter .controls input[type=number] {
+  max-width: 80px;
+}
+.b-jFilter .grid {
+  display: grid;
+  grid-gap: 0.8vmin;
+}
+@media only screen and (min-width: 600px) and (max-width: 960px) {
+  .b-jFilter .grid {
+    grid-template-columns: minmax(120px, 1fr) minmax(120px, 1fr) minmax(120px, 1fr);
+  }
+}
+@media only screen and (min-width: 961px) {
+  .b-jFilter .grid {
+    grid-template-columns: minmax(100px, 1fr) minmax(100px, 1fr) minmax(100px, 1fr) minmax(100px, 1fr);
+    grid-gap: 1.2vmin;
+  }
+}
+.b-jFilter .grid .cell {
+  max-width: 100%;
+}
+.b-jFilter .grid .cell .art-ad {
+  position: relative;
+  padding: 0;
+  margin: 0;
+  background: #d4d4d4;
+  border: 1px solid #bdbdbd;
+  border-radius: 1px;
+  overflow: hidden;
+}
+@media only screen and (min-width: 961px) {
+  .b-jFilter .grid .cell .art-ad {
+    border-radius: 2px;
+  }
+}
+.b-jFilter .grid .cell .art-ad .title {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.15;
+  overflow: hidden;
+  margin: 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  z-index: 5;
+}
+.b-jFilter .grid .cell .art-ad:hover {
+  border-color: #e77817;
+}
+.b-jFilter .grid .cell .art-ad:hover .title {
+  color: #e77817;
+}
+.b-jFilter .grid .cell .art-ad .image {
+  position: relative;
+  height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100% 0 0;
+}
+.b-jFilter .grid .cell .art-ad .image img {
+  align-self: center;
+  width: auto !important;
+  height: auto !important;
+  min-width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+@media only screen and (max-width: 960px) {
+  .b-jFilter .grid .cell .art-ad .date {
+    display: none;
+  }
+}
+@media only screen and (min-width: 961px) {
+  .b-jFilter .grid .cell .art-ad .date {
+    font-size: 11px;
+    color: #555;
+    line-height: 1;
+    position: absolute;
+    right: 6px;
+    background: #f8f9fa;
+    padding: 2px;
+  }
+}
+.b-jFilter .grid .cell .art-ad .excerpt {
+  color: #555;
+  line-height: 1.15;
+  font-size: 14px;
+  height: 3.6em;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  text-align: left;
+}
+.b-jFilter p.line-not-authorized {
+  margin: 1em 0;
+  background: #f8f9fa;
+  padding: 0.5em;
+  border: 1px solid #bdbdbd;
+  font-weight: bold;
+}
+.b-jFilter .jFilter-AddPost {
+  transition: all 0.3s ease;
+  margin: 1em auto;
+  padding: 0.8rem 1rem;
+  background: #f8f9fa;
+  border-radius: 2px;
+  border: 1px solid #bdbdbd;
+}
+.b-jFilter .jFilter-AddPost.active {
+  border: 1px solid #e77817;
+}
+@media only screen and (max-width: 600px) {
+  .b-jFilter .jFilter-AddPost .ads-row {
+    width: 100%;
+  }
+  .b-jFilter .jFilter-AddPost .ads-row .ads-column {
+    width: 100%;
+  }
+  .b-jFilter .jFilter-AddPost .ads-row .ads-column.column-image {
+    padding: 1em 0;
+  }
+}
+@media only screen and (min-width: 601px) {
+  .b-jFilter .jFilter-AddPost .ads-row {
+    display: flex;
+  }
+  .b-jFilter .jFilter-AddPost .ads-row .ads-column.column-form {
+    flex-basis: 68%;
+  }
+  .b-jFilter .jFilter-AddPost .ads-row .ads-column.column-image {
+    flex-basis: 32%;
+    padding: 4px;
+  }
+}
+.b-jFilter .jFilter-AddPost .jFilter-form .title {
+  font-size: 20px;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form label {
+  margin: 0;
+  cursor: pointer;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form label .req {
+  color: #F44336;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form > .field,
+.b-jFilter .jFilter-AddPost .jFilter-form .fields-row-50-50 {
+  margin: 0.125em 0 0.626em;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form > .field .radio-label {
+  display: inline;
+  margin-right: 1em;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form > .field input[type='checkbox'],
+.b-jFilter .jFilter-AddPost .jFilter-form > .field input[type='radio'] {
+  width: 18px;
+  height: 18px;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form .fields-row-50-50 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form .fields-row-50-50 > .field {
+  width: 48%;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form input[type='file'] {
+  font-size: 18px;
+  overflow: hidden;
+}
+.b-jFilter .jFilter-AddPost .jFilter-form input[type='file'],
+.b-jFilter .jFilter-AddPost .jFilter-form button[type='submit'],
+.b-jFilter .jFilter-AddPost .jFilter-form input[type='submit'] {
+  cursor: pointer;
+}
+.b-jFilter .jFilter-AddPost input[type='file'],
+.b-jFilter .jFilter-AddPost input[type='text'],
+.b-jFilter .jFilter-AddPost input[type='tel'],
+.b-jFilter .jFilter-AddPost input[type='email'],
+.b-jFilter .jFilter-AddPost .select,
+.b-jFilter .jFilter-AddPost textarea {
+  border: 2px solid #e77817;
+  width: 100%;
+  background: white;
+}
+@media only screen and (min-width: 981px) {
+}
+.b-jFilter .jFilter-AddPost .select {
+  padding: 5px;
+  border: 2px solid #e77817;
+  font-size: 112.5%;
+  border-radius: 2px;
+}
+.b-jFilter .jFilter-AddPost .message {
+  padding: 10px;
+  background: #fae4d0;
+  border: 1px solid #e77817;
+  width: 100%;
+  margin: 1em 0;
+  color: #495057;
+}
+.b-jFilter .jFilter-AddPost .message p {
+  margin: 0;
+}

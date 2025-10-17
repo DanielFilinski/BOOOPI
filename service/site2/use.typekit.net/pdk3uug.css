@@ -1,0 +1,50 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * proxima-nova:
+ *   - http://typekit.com/eulas/00000000000000007735e603
+ *   - http://typekit.com/eulas/00000000000000007735e60d
+ *   - http://typekit.com/eulas/00000000000000007735e609
+ *   - http://typekit.com/eulas/00000000000000007735e606
+ *   - http://typekit.com/eulas/00000000000000007735e605
+ *
+ * © 2009-2025 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2022-10-17 11:01:31 UTC"}*/
+
+@import url("../p.typekit.net/p_s%3D1%26k%3Dpdk3uug%26ht%3Dtk%26f%3D139.173.175.5474.25136%26a%3D752195%26app%3Dtypekit%26e%3Dcss.css");
+
+@font-face {
+font-family:"proxima-nova";
+src:url("af/2555e1/00000000000000007735e603/30/l/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn7%26v%3D3") format("woff2"),url("af/2555e1/00000000000000007735e603/30/d/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn7%26v%3D3") format("woff"),url("af/2555e1/00000000000000007735e603/30/a/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn7%26v%3D3") format("opentype");
+font-display:swap;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"proxima-nova";
+src:url("af/78aca8/00000000000000007735e60d/30/l/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn6%26v%3D3") format("woff2"),url("af/78aca8/00000000000000007735e60d/30/d/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn6%26v%3D3") format("woff"),url("af/78aca8/00000000000000007735e60d/30/a/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn6%26v%3D3") format("opentype");
+font-display:swap;font-style:normal;font-weight:600;font-stretch:normal;
+}
+
+@font-face {
+font-family:"proxima-nova";
+src:url("af/efe4a5/00000000000000007735e609/30/l/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn4%26v%3D3") format("woff2"),url("af/efe4a5/00000000000000007735e609/30/d/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn4%26v%3D3") format("woff"),url("af/efe4a5/00000000000000007735e609/30/a/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn4%26v%3D3") format("opentype");
+font-display:swap;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"proxima-nova";
+src:url("af/1be3c2/00000000000000007735e606/30/l/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn3%26v%3D3") format("woff2"),url("af/1be3c2/00000000000000007735e606/30/d/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn3%26v%3D3") format("woff"),url("af/1be3c2/00000000000000007735e606/30/a/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn3%26v%3D3") format("opentype");
+font-display:swap;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"proxima-nova";
+src:url("af/23e139/00000000000000007735e605/30/l/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn5%26v%3D3") format("woff2"),url("af/23e139/00000000000000007735e605/30/d/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn5%26v%3D3") format("woff"),url("af/23e139/00000000000000007735e605/30/a/primer%3D7fa3915bdafdf03041871920a205bef951d72bf64dd4c4460fb992e3ecc3a862%26fvd%3Dn5%26v%3D3") format("opentype");
+font-display:swap;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+.btn,a,body,h1,h2,h3,h4,p { font-family: "proxima-nova",sans-serif; }
